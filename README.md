@@ -72,7 +72,7 @@ git branch -M main
 git remote add origin https://github.com/YOUR-USERNAME/LPAT-Linux-Privilege-Escalation-Toolkit.git
 git push -u origin main
 ```
-Replace `YOUR-USERNAME` with your GitHub username.
+Replace `shakib khan` with your GitHub username.
 
-## Author
+## Author shakib khan
 Add your name, GitHub profile, and project date before submission.
