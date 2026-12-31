@@ -1,0 +1,31 @@
+LPAT PROJECT EXPLANATION VIDEO SCRIPT (approx. 4–6 minutes)
+
+Before recording:
+- Run the project on your own Kali Linux system.
+- Capture genuine output and screenshots.
+- Do not show passwords, private IPs, personal files, or other sensitive data.
+- Replace bracketed prompts with your real details.
+
+0:00–0:30 | Introduction
+"Hello, my name is [YOUR NAME]. This is my project, Linux Privilege Escalation Automation Toolkit, also called LPAT. It is a read-only Linux security auditing tool built using Python. Its purpose is to identify configuration conditions that deserve security review."
+
+0:30–1:10 | Problem and objective
+"Linux systems can have risks related to file permissions, SUID and SGID bits, sudo policies, cron jobs, systemd services and file capabilities. Manually checking these items can take time. LPAT collects selected evidence and gives remediation recommendations."
+
+1:10–2:00 | Technology and architecture
+"The project uses Python 3 and the Python standard library. It provides a command-line scanner and a local web dashboard. The scanner gathers system information, runs independent checks, normalizes findings, counts severity levels and exports JSON and HTML reports."
+
+2:00–3:00 | Terminal demonstration
+"Here I am running the scanner on my authorized Kali Linux environment with the command: python3 lpat.py --scan. The output shows the host information, severity summary and findings. Each finding includes evidence and a suggested mitigation. A finding is an audit lead and must be validated; it is not automatically proof of exploitability."
+
+3:00–4:00 | Dashboard demonstration
+"Now I start the local dashboard with: python3 lpat.py --serve. I open http://127.0.0.1:8080 in the browser and click Run security scan. The dashboard displays severity totals, system information and the findings table."
+
+4:00–4:40 | Reports and testing
+"The tool also creates JSON and HTML reports in the reports folder. I ran the included automated tests with: python3 -m unittest discover -s tests -v. [Show your actual test output.]"
+
+4:40–5:20 | Safety and conclusion
+"LPAT is detection-only. It does not exploit vulnerabilities, attempt to obtain root access, or change system settings. It is intended for systems I own or am authorized to assess. This project helped me practice Python scripting, Linux permissions, security auditing and reporting. Thank you."
+
+IMPORTANT:
+Do not claim a feature works unless you have demonstrated it. Mention any checks that could not run because of permissions or missing utilities. Add actual screenshots and test results to your report.
